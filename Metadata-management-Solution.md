@@ -1,5 +1,6 @@
 Metadata management involves managing metadata about other data, whereby this "other data" is generally referred to as content data. 
 
+## Metadata management Solution Software
 
 **Collibra Data Governance Center**
 
