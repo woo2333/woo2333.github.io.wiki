@@ -5,7 +5,7 @@ some
 ****
 
 **Collibra Data Governance Center**
-** ASG Technologies Enterprise Data Intelligence**
-** Informatica Enterprise Information Catalog**
-** Talend Metadata Manager**
-** erwin Web Portal (EWP) & erwin Data Governance (EDG)**
+**ASG Technologies Enterprise Data Intelligence**
+**Informatica Enterprise Information Catalog**
+**Talend Metadata Manager**
+**erwin Web Portal (EWP) & erwin Data Governance (EDG)**
