@@ -4,7 +4,7 @@ some
 
 ****
 
-** Collibra Data Governance Center**
+**Collibra Data Governance Center**
 ** ASG Technologies Enterprise Data Intelligence**
 ** Informatica Enterprise Information Catalog**
 ** Talend Metadata Manager**
